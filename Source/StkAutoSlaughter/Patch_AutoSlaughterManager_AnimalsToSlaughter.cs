@@ -24,6 +24,10 @@ public static class Patch_AutoSlaughterManager_AnimalsToSlaughter
 
 		if (animal.health.hediffSet.HasHediff(HediffDefOf.Pregnant))
 			ageWeight *= 1f - animal.health.hediffSet.GetFirstHediffOfDef(HediffDefOf.Pregnant).Severity;
+
+		// Even when bonded is allowed, we really should prefer other animals.
+		if (animal.relations.GetDirectRelationsCount(PawnRelationDefOf.Bond) > 0)
+			ageWeight *= 0.1f;
 	
 		return ageWeight;
 	}
@@ -32,8 +36,8 @@ public static class Patch_AutoSlaughterManager_AnimalsToSlaughter
 	{
 		if (animal.relations.GetDirectRelationsCount(PawnRelationDefOf.Bond) > 0)
 			return true;
-		
-		if (animal.Name != null && !animal.Name.Numerical)
+
+		if (SlaughterModSettings.countNamedAsBonded && animal.Name != null && !animal.Name.Numerical)
 			return true;
 
 		return false;

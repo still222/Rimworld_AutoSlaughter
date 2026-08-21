@@ -10,4 +10,6 @@
   <AutoSlaugtherHeaderTooltipCurrentFemales>The current number of all females in the colony.</AutoSlaugtherHeaderTooltipCurrentFemales>
   <AutoSlaugtherHeaderTooltipMaxFemales>The maximum number of all females in the colony.\n\nHandlers will automatically slaughter any extras.</AutoSlaugtherHeaderTooltipMaxFemales>
 
+  <stk.autoslaughter.countNamedAsBonded>Count any named animal as bonded and prevent them from being automatically culled</stk.autoslaughter.countNamedAsBonded>
+
 </LanguageData>
