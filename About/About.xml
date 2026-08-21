@@ -2,11 +2,11 @@
 <ModMetaData>
 	<name>StK AutoSlaughter</name>
 	<author>stk</author>
-    <modVersion>v0.0.0</modVersion>
+	<modVersion>v1.0.0</modVersion>
 	<supportedVersions>
 		<li>1.6</li>
 	</supportedVersions>
-	<packageId>stk.autoslaughter</packageId>
+	<packageId>stk.AutoSlaughter</packageId>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>
@@ -15,5 +15,10 @@
 			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
 		</li>
 	</modDependencies>
-	<description>Tuned autoslaughter</description>
+	<incompatibleWith>
+		<li>llunak.ImprovedAutoSlaughter</li>
+	</incompatibleWith>
+	<description>Slaughter prefers either too old or youngest animals. Bonding filter also includes all named animals.
+
+Very extensive fork of "Improved Auto Slaughter" by llunak</description>
 </ModMetaData>

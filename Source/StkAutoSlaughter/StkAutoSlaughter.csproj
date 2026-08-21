@@ -25,13 +25,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Reference Include="ImprovedAutoSlaughter">
-      <HintPath>..\..\..\..\..\workshop\content\294100\3378091537\Assemblies\ImprovedAutoSlaughter.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-  </ItemGroup>
-
-  <ItemGroup>
     <Publicize Include="Assembly-CSharp;0Harmony;UnityEngine.IMGUIModule" />
     <DoNotPublicize Include="0Harmony:System.Runtime.CompilerServices.DefaultInterpolatedStringHandler" />
   </ItemGroup>

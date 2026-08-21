@@ -1,18 +1,13 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <LanguageData>
 
+  <AutoSlaugtherTip>Old animals are slaughtered first from oldest to youngest, then other animals from youngest to oldest. It will also favour non-pregnant animals.</AutoSlaugtherTip>
+
   <AnimalMaleAdult>Male total</AnimalMaleAdult>
   <AnimalFemaleAdult>Female total</AnimalFemaleAdult>
-
-  <!-- Needs to fit 2 lines -->
-  <AutoSlaugtherTip>Old animals are slaughtered first from oldest to youngest, then other animals from youngest to oldest, then pregnant animals from most recent to least recent pregnancy.</AutoSlaugtherTip>
-
   <AutoSlaugtherHeaderTooltipCurrentMales>The current number of all males in the colony.</AutoSlaugtherHeaderTooltipCurrentMales>
   <AutoSlaugtherHeaderTooltipMaxMales>The maximum number of all males in the colony.\n\nHandlers will automatically slaughter any extras.</AutoSlaugtherHeaderTooltipMaxMales>
   <AutoSlaugtherHeaderTooltipCurrentFemales>The current number of all females in the colony.</AutoSlaugtherHeaderTooltipCurrentFemales>
   <AutoSlaugtherHeaderTooltipMaxFemales>The maximum number of all females in the colony.\n\nHandlers will automatically slaughter any extras.</AutoSlaugtherHeaderTooltipMaxFemales>
-
-  <ImprovedAutoSlaughter.OldLifeExpectancyThreshold>Old age threshold: {0}%</ImprovedAutoSlaughter.OldLifeExpectancyThreshold>
-  <ImprovedAutoSlaughter.OldLifeExpectancyThresholdTooltip>Specifies a percentage of animal's life expectancy as the threshold when the animal is considered to be too old and prioritized for slaughtering.</ImprovedAutoSlaughter.OldLifeExpectancyThresholdTooltip>
 
 </LanguageData>

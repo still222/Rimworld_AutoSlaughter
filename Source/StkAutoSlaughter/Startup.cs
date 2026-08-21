@@ -8,7 +8,7 @@ public static class Startup
 {
 	static Startup()
 	{
-		var harmony = new Harmony("stk.autoslaughter");
+		var harmony = new Harmony("stk.AutoSlaughter");
 		harmony.PatchAll();
 	}
 

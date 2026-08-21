@@ -4,7 +4,7 @@ using RimWorld;
 using Verse;
 using static Verse.AutoSlaughterManager;
 
-namespace StkAutoSlaughter.Patch;
+namespace StkAutoSlaughter;
 
 [HarmonyPatch(typeof(AutoSlaughterManager), nameof(AutoSlaughterManager.AnimalsToSlaughter), MethodType.Getter)]
 public static class Patch_AutoSlaughterManager_AnimalsToSlaughter
