@@ -2,11 +2,11 @@
 <ModMetaData>
 	<name>StK AutoSlaughter</name>
 	<author>stk</author>
-	<modVersion>v1.0.0</modVersion>
+	<modVersion>v1.0.2</modVersion>
 	<supportedVersions>
 		<li>1.6</li>
 	</supportedVersions>
-	<packageId>stk.AutoSlaughter</packageId>
+	<packageId>stk.autoslaughter</packageId>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>

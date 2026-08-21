@@ -53,7 +53,7 @@ public static class Patch_AutoSlaughterManager_AnimalsToSlaughter
 
 	}
 
-	// Replacing entire vanilla method, because I think it will be easier to maintain than the huge transplier
+	// Replacing entire vanilla method, because I think it will be easier to maintain than a huge transplier
 	[HarmonyPrefix]
 	public static bool Prefix(AutoSlaughterManager __instance, ref List<Pawn> __result)
 	{
