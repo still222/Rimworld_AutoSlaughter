@@ -28,6 +28,17 @@ public static class Patch_AutoSlaughterManager_AnimalsToSlaughter
 		return ageWeight;
 	}
 
+	public static bool CountsAsBonded(Pawn animal)
+	{
+		if (animal.relations.GetDirectRelationsCount(PawnRelationDefOf.Bond) > 0)
+			return true;
+		
+		if (animal.Name != null && !animal.Name.Numerical)
+			return true;
+
+		return false;
+	}
+
 	public static IEnumerable<Pawn> CullingList(List<Pawn> inputList, List<Pawn> alreadyInList, AutoSlaughterConfig config, int excessAnimals)
 	{
 		foreach (Pawn animal in inputList)
@@ -41,7 +52,7 @@ public static class Patch_AutoSlaughterManager_AnimalsToSlaughter
 			if (!CanAutoSlaughterNow(animal)) // Patch this method if you want additional logic to prevent culling
 				continue;
 
-			if (!config.allowSlaughterBonded && (animal.Name != null || animal.relations.GetDirectRelationsCount(PawnRelationDefOf.Bond) > 0))
+			if (!config.allowSlaughterBonded && CountsAsBonded(animal))
 				continue;
 			
 			if (!config.allowSlaughterPregnant && animal.health.hediffSet.HasHediff(HediffDefOf.Pregnant))

@@ -35,7 +35,7 @@ public static class Patch_Dialog_AutoSlaughter_CountPlayerAnimals
 			if (spawnedColonyAnimal.def != animal || !AutoSlaughterManager.CanEverAutoSlaughter(spawnedColonyAnimal))
 				continue;
 
-			if (spawnedColonyAnimal.Name != null || spawnedColonyAnimal.relations.GetDirectRelationsCount(PawnRelationDefOf.Bond) > 0)
+			if (Patch_AutoSlaughterManager_AnimalsToSlaughter.CountsAsBonded(spawnedColonyAnimal))
 				currentBonded++;
 
 			if (spawnedColonyAnimal.health.hediffSet.HasHediff(HediffDefOf.Pregnant))
