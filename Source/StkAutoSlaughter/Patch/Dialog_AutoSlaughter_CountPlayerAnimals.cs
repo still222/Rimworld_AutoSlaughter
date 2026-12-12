@@ -2,10 +2,10 @@ using HarmonyLib;
 using RimWorld;
 using Verse;
 
-namespace StkAutoSlaughter;
+namespace StkAutoSlaughter.Patch;
 
 [HarmonyPatch(typeof(Dialog_AutoSlaughter), nameof(Dialog_AutoSlaughter.CountPlayerAnimals))]
-public static class Patch_Dialog_AutoSlaughter_CountPlayerAnimals
+public static class Dialog_AutoSlaughter_CountPlayerAnimals
 {
 	// Replacing entire vanilla method, because I think it will be easier to maintain than a huge transplier
 	[HarmonyPrefix]
@@ -35,7 +35,7 @@ public static class Patch_Dialog_AutoSlaughter_CountPlayerAnimals
 			if (spawnedColonyAnimal.def != animal || !AutoSlaughterManager.CanEverAutoSlaughter(spawnedColonyAnimal))
 				continue;
 
-			if (Patch_AutoSlaughterManager_AnimalsToSlaughter.CountsAsBonded(spawnedColonyAnimal))
+			if (AutoSlaughterManager_AnimalsToSlaughter.CountsAsBonded(spawnedColonyAnimal))
 				currentBonded++;
 
 			if (spawnedColonyAnimal.health.hediffSet.HasHediff(HediffDefOf.Pregnant))

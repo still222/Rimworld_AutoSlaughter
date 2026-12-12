@@ -4,17 +4,17 @@ using RimWorld;
 using Verse;
 using static Verse.AutoSlaughterManager;
 
-namespace StkAutoSlaughter;
+namespace StkAutoSlaughter.Patch;
 
 [HarmonyPatch(typeof(AutoSlaughterManager), nameof(AutoSlaughterManager.AnimalsToSlaughter), MethodType.Getter)]
-public static class Patch_AutoSlaughterManager_AnimalsToSlaughter
+public static class AutoSlaughterManager_AnimalsToSlaughter
 {
 	public static float LifeExpectancyFactor(Pawn animal)
 	{
 		return 1f;	// In case you want to tune it somehow
 	}
 
-	public static float SlaughterWeight(Pawn animal)
+	static float SlaughterWeight(Pawn animal)
 	{
 		float lifeExpectancy = animal.RaceProps.lifeExpectancy * GenDate.TicksPerYear * LifeExpectancyFactor(animal);
 		float AgeBiologicalTicks = animal.ageTracker.AgeBiologicalTicks;
@@ -43,7 +43,7 @@ public static class Patch_AutoSlaughterManager_AnimalsToSlaughter
 		return false;
 	}
 
-	public static IEnumerable<Pawn> CullingList(List<Pawn> inputList, List<Pawn> alreadyInList, AutoSlaughterConfig config, int excessAnimals)
+	static IEnumerable<Pawn> CullingList(List<Pawn> inputList, List<Pawn> alreadyInList, AutoSlaughterConfig config, int excessAnimals)
 	{
 		foreach (Pawn animal in inputList)
 		{
